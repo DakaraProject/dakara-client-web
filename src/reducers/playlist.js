@@ -98,6 +98,7 @@ const defaultPlayerStatus = {
     timing: 0,
     paused: false,
     in_transition: false,
+    in_error: false,
     date: new Date().toString(),
   },
 }

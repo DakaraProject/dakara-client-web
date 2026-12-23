@@ -24,6 +24,7 @@ export const playerStatusPropType = PropTypes.shape({
   timing: PropTypes.number.isRequired,
   paused: PropTypes.bool.isRequired,
   in_transition: PropTypes.bool.isRequired,
+  in_error: PropTypes.bool.isRequired,
   date: PropTypes.string.isRequired,
 })
 

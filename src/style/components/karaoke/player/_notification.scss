@@ -18,5 +18,10 @@
 
   .error {
     @include sizes.make-vertical-row-padding(horizontal);
+
+    // make first notification a bit further from the top
+    &:first-child {
+      @include sizes.make-gap(padding, top, 0.33);
+    }
   }
 }

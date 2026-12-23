@@ -53,7 +53,11 @@ export default function Player() {
   let progress = 0
   if (isPlaying) {
     const { song } = playerStatus.playlist_entry
-    if (!playerStatus.in_transition && song.duration > 0) {
+    if (
+      !playerStatus.in_transition &&
+      !playerStatus.in_error &&
+      song.duration > 0
+    ) {
       progress = Math.min(playerStatus.timing / song.duration, 1)
     } else {
       progress = undefined
