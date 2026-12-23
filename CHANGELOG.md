@@ -30,6 +30,10 @@
 
 ## Unreleased
 
+### Fixed
+
+- Fixed missing estimated date of play of queuing entries.
+
 ## 1.10.0 - 2026-08-13
 
 ### Update notes

@@ -323,7 +323,7 @@ export default function QueuingEntry({ entry, positions, ...rest }) {
         </DetailText>
         {queuingEntryDigest && (
           <DetailText icon="la-clock" name="Should play at">
-            <DateTime iso={entry.date_play} />
+            <DateTime iso={queuingEntryDigest.date_play} />
           </DetailText>
         )}
       </Details>
