@@ -106,7 +106,7 @@ export default class PlayerNotification extends Component {
         displayAlterationResponseId: null,
         displayPlayerErrorId: null,
       })
-    }, 5000)
+    }, 10000)
   }
 
   render() {
@@ -122,7 +122,7 @@ export default class PlayerNotification extends Component {
       // take the latest playerError
       const playerError = playerErrors[playerErrors.length - 1]
       key = displayPlayerErrorId
-      message = playerError.error_message
+      message = `Error when playing ${playerError.playlist_entry.song.title}: ${playerError.error_message}`
     }
 
     // if there is no message to display, do not show any notification
